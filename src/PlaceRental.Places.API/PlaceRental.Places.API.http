@@ -1,0 +1,6 @@
+@PlaceRental.Places.API_HostAddress = http://localhost:5216
+
+GET {{PlaceRental.Places.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

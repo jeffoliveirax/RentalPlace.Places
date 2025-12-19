@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{4E526A37-C200-45E4-97EE-1387BA10814F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PlaceRental.Places.Application", "src\PlaceRental.Places.Application\PlaceRental.Places.Application.csproj", "{4131E088-4C04-433E-AD54-55884EBB3CD5}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PlaceRental.Places.API", "src\PlaceRental.Places.API\PlaceRental.Places.API.csproj", "{5EE34807-3DBE-46EB-92AE-78224AE4FE0D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "PlaceRental.Places.Core", "src\PlaceRental.Places.Core\PlaceRental.Places.Core.csproj", "{1F8FC81D-96C0-41EB-BE86-39151F48B7BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PlaceRental.Places.Infrastructure", "src\PlaceRental.Places.Infrastructure\PlaceRental.Places.Infrastructure\PlaceRental.Places.Infrastructure.csproj", "{B10FED0C-3879-4040-BE37-67A506FE3F98}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4131E088-4C04-433E-AD54-55884EBB3CD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4131E088-4C04-433E-AD54-55884EBB3CD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4131E088-4C04-433E-AD54-55884EBB3CD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4131E088-4C04-433E-AD54-55884EBB3CD5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5EE34807-3DBE-46EB-92AE-78224AE4FE0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5EE34807-3DBE-46EB-92AE-78224AE4FE0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5EE34807-3DBE-46EB-92AE-78224AE4FE0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5EE34807-3DBE-46EB-92AE-78224AE4FE0D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F8FC81D-96C0-41EB-BE86-39151F48B7BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F8FC81D-96C0-41EB-BE86-39151F48B7BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F8FC81D-96C0-41EB-BE86-39151F48B7BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F8FC81D-96C0-41EB-BE86-39151F48B7BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B10FED0C-3879-4040-BE37-67A506FE3F98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B10FED0C-3879-4040-BE37-67A506FE3F98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B10FED0C-3879-4040-BE37-67A506FE3F98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B10FED0C-3879-4040-BE37-67A506FE3F98}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4131E088-4C04-433E-AD54-55884EBB3CD5} = {4E526A37-C200-45E4-97EE-1387BA10814F}
+		{5EE34807-3DBE-46EB-92AE-78224AE4FE0D} = {4E526A37-C200-45E4-97EE-1387BA10814F}
+		{1F8FC81D-96C0-41EB-BE86-39151F48B7BC} = {4E526A37-C200-45E4-97EE-1387BA10814F}
+		{B10FED0C-3879-4040-BE37-67A506FE3F98} = {4E526A37-C200-45E4-97EE-1387BA10814F}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {937531EB-8CF4-4AA4-BA1F-E483AB8CC67C}
+	EndGlobalSection
+EndGlobal
